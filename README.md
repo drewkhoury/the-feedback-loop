@@ -1,4 +1,4 @@
-# The (Feedback) Loop
+# About The (Feedback) Loop
 
 > The Feedback Loop is a small network of professionals who believe growth comes from feedback - in how we deliver, how we think, and how we show up publicly.
 
@@ -14,9 +14,9 @@
 
 # How it works
 
-**Every week, we post something worth saying.** When someone shares, we respond with intent — offering feedback, amplifying signal, and refining our craft together.
+**Every week, we aim to post something worth saying.** When someone shares, we respond with intent — offering feedback, amplifying signal, and refining our craft together.
 
-**Every few months**, we meet to reflect, share lessons, and stay sharp together.
+**Every few months**, we come together to reflect, share what's working, and get a little better together.
 
 # Who, me?
 If you value clarity over clout and want to grow alongside thoughtful peers, you’ll fit right in. That’s the loop.
